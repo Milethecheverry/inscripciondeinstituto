@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SCHOOL PTM| Inscripciones</title>
+
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark menu">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-mortarboard-fill"></i> SCHOOL PTM
+        </a>
+
+        <span class="text-white small">Portal de inscripciones</span>
+    </div>
+</nav>
+
+
+<header class="portada">
+    <div class="container">
+        <span class="etiqueta">NUEVO COMIENZO · NUEVAS OPORTUNIDADES</span>
+
+        <h1>Tu futuro comienza<br>con una decisión.</h1>
+
+        <p>
+            Registra tus datos y da el primer paso
+            hacia tus metas académicas.
+        </p>
+    </div>
+</header>
+
+
+<main class="container py-5">
+
+    <div class="row g-4">
+
+       
+        <div class="col-lg-8">
+
+            <div class="formulario">
+
+                <div class="titulo-formulario">
+                    <span class="icono-titulo">
+                        <i class="bi bi-person-vcard"></i>
+                    </span>
+
+                    <div>
+                        <h2>Inscripción estudiantil</h2>
+                        <p>Completa tus datos para iniciar tu registro.</p>
+                    </div>
+                </div>
+
+                <div id="mensaje" class="alert alert-success d-none">
+                    <i class="bi bi-check-circle-fill"></i>
+                    ¡Tu formulario fue registrado correctamente!
+                </div>
+
+                <form id="registro">
+
+
+                    <h5 class="subtitulo">
+                        <i class="bi bi-person"></i>
+                        Datos personales
+                    </h5>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Nombre completo *</label>
+
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-person-fill"></i>
+                                </span>
+
+                                <input type="text" class="form-control"
+                                placeholder="Escribe tu nombre" required>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Correo electrónico *</label>
+
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-envelope-fill"></i>
+                                </span>
+
+                                <input type="email" class="form-control"
+                                placeholder="ejemplo@gmail.com" required>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Tipo de documento *</label>
+
+                            <select class="form-select" required>
+                                <option value="">Selecciona una opción</option>
+                                <option>Cédula de ciudadanía</option>
+                                <option>Tarjeta de identidad</option>
+                                <option>Cédula de extranjería</option>
+                                <option>Pasaporte</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Número de documento *</label>
+
+                            <input type="text" class="form-control"
+                            placeholder="Número de identificación" required>
+                        </div>
+
+                    </div>
+
+                    <hr>
+
+
+                    <h5 class="subtitulo">
+                        <i class="bi bi-book"></i>
+                        Información académica
+                    </h5>
+
+                    <div class="mb-3">
+                        <label class="form-label">Programa académico *</label>
+
+                        <select class="form-select" required>
+                            <option value="">Selecciona tu programa</option>
+                            <option>Desarrollo de Software</option>
+                            <option>Ingeniería de Sistemas</option>
+                            <option>Administración de Empresas</option>
+                            <option>Contabilidad</option>
+                            <option>Diseño Gráfico</option>
+                        </select>
+                    </div>
+
+                    <label class="form-label">Jornada de estudio *</label>
+
+                    <div class="opciones-jornada mb-3">
+
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio"
+                            name="jornada" id="diurna" required>
+
+                            <label class="form-check-label" for="diurna">
+                                <i class="bi bi-sun-fill"></i> Diurna
+                            </label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio"
+                            name="jornada" id="nocturna">
+
+                            <label class="form-check-label" for="nocturna">
+                                <i class="bi bi-moon-stars-fill"></i> Nocturna
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <hr>
+
+                    
+                    <h5 class="subtitulo">
+                        <i class="bi bi-chat-left-text"></i>
+                        Información adicional
+                    </h5>
+
+                    <div class="mb-3">
+                        <label class="form-label">Comentarios</label>
+
+                        <textarea class="form-control" rows="3"
+                        placeholder="Cuéntanos si tienes alguna inquietud..."></textarea>
+                    </div>
+
+                    <div class="form-check mb-4">
+                        <input class="form-check-input" type="checkbox"
+                        id="aceptar" required>
+
+                        <label class="form-check-label" for="aceptar">
+                            Acepto los
+                            <a href="#" data-bs-toggle="modal"
+                            data-bs-target="#terminos">términos y condiciones</a>.
+                        </label>
+                    </div>
+
+                    
+                    <div class="d-flex flex-wrap gap-2">
+
+                        <button type="submit" class="btn btn-enviar">
+                            <i class="bi bi-send-fill"></i>
+                            Enviar inscripción
+                        </button>
+
+                        <button type="reset" class="btn btn-limpiar">
+                            <i class="bi bi-arrow-counterclockwise"></i>
+                            Limpiar
+                        </button>
+
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+        
+        <div class="col-lg-4">
+
+            <div class="panel-lateral">
+
+                <div class="icono-panel">
+                    <i class="bi bi-stars"></i>
+                </div>
+
+                <h3>¡Nos alegra que estés aquí!</h3>
+
+                <p>
+                    Estamos preparados para acompañarte
+                    en esta nueva etapa de aprendizaje.
+                </p>
+
+                <hr>
+
+                <h5>Antes de inscribirte:</h5>
+
+                <ul>
+                    <li>Verifica tus datos personales.</li>
+                    <li>Selecciona tu programa académico.</li>
+                    <li>Elige tu jornada de estudio.</li>
+                    <li>Acepta los términos.</li>
+                </ul>
+
+                <span class="badge rounded-pill">
+                    Inscripciones abiertas
+                </span>
+
+            </div>
+
+           
+            <div class="preguntas mt-4">
+
+                <h5><i class="bi bi-question-circle"></i> Preguntas frecuentes</h5>
+
+                <div class="accordion" id="faq">
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                            type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuesta1">
+                                ¿Cómo realizo mi inscripción?
+                            </button>
+                        </h2>
+
+                        <div id="respuesta1" class="accordion-collapse collapse"
+                        data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                Completa tus datos y presiona el botón
+                                Enviar inscripción.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                            type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuesta2">
+                                ¿Qué programas ofrecen?
+                            </button>
+                        </h2>
+
+                        <div id="respuesta2" class="accordion-collapse collapse"
+                        data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                Contamos con diferentes programas
+                                académicos para tu formación.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                            type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuesta3">
+                                ¿Puedo elegir mi jornada?
+                            </button>
+                        </h2>
+
+                        <div id="respuesta3" class="accordion-collapse collapse"
+                        data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                Sí, puedes seleccionar jornada diurna
+                                o nocturna en el formulario.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="btn btn-ayuda w-100 mt-3"
+                data-bs-toggle="modal" data-bs-target="#ayuda">
+                    <i class="bi bi-info-circle"></i>
+                    Más información
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</main>
+
+
+<div class="modal fade" id="ayuda" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Información de inscripción</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                Recuerda completar los campos obligatorios
+                y revisar la información antes de enviar tu inscripción.
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-enviar" data-bs-dismiss="modal">
+                    Entendido
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="terminos" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Términos y condiciones</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                El estudiante se compromete a proporcionar
+                información correcta y completa durante su inscripción.
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-enviar" data-bs-dismiss="modal">
+                    Cerrar
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<footer>
+    <h5>SCHOOL PTM</h5>
+    <p>Construye tu futuro a través del conocimiento.</p>
+    <small>Actividad académica desarrollada con Bootstrap 5.</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
